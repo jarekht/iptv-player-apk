@@ -1,8 +1,0 @@
-Nowości w wersji 1.4:
-
-- powód błędu na ekranie, gdy kanał nie działa
-- stan konta u dostawcy przy błędzie i w ustawieniach
-- automatyczna próba drugiego formatu kanału i obsługa przekierowań
-- rzadsze ponawianie i mniej zapytań do serwera dostawcy
-- ostatnio oglądany kanał osobno dla każdej listy
-- odmowa serwera nie jest już powtarzana kilka razy z rzędu
