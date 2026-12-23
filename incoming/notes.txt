@@ -1,6 +1,0 @@
-Nowości w wersji 1.2:
-
-- nowy wygląd, logo kanałów i program TV
-- podział na TV, Filmy i Seriale
-- dopasowanie obrazu, małe okienko i wyłącznik czasowy
-- automatyczne aktualizacje
