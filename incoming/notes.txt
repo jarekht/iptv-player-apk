@@ -1,6 +1,0 @@
-Nowości w wersji 1.3:
-
-- lista kanałów z pliku .m3u lub .m3u8 (Przeglądaj…)
-- wysyłanie pliku z telefonu na telewizor przez WiFi
-- otwieranie list prosto z menedżera plików
-- poprawne nazwy z przecinkami i polskimi znakami ze starszych list
